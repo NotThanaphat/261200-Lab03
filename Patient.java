@@ -6,8 +6,8 @@ public class Patient {
     private int birthYear; // patient's year of birth (CE)
     private double height; // patient's height in centimeters
     private double weight; // patient's weight in kilograms
-    private String bloodGroup;
-    private String phoneNumber;
+    private String bloodGroup;  // patient's blood group (A, B, O, AB with optional +/-)
+    private String phoneNumber; // patient's phone number (XXX-XXX-XXXX)
 
 
     public boolean validateNameLength(String name){
